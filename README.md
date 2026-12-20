@@ -68,3 +68,9 @@ harness/
 - **ToolRegistry**: 统一工具管理，不硬编码
 - **Hook 系统**: pre/post tool/loop 事件
 - **模块可组合**: 按需引入，不耦合
+
+## 许可证
+
+本项目有权授权的原创代码和文档采用 [MIT 许可证](./LICENSE)。第三方代码、引用资料、数据及其原有许可和版权声明不受影响。
+
+参考项目 [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) 的 MIT 版权及许可声明见 [LICENSES/learn-claude-code-MIT.txt](./LICENSES/learn-claude-code-MIT.txt)。
